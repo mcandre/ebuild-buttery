@@ -23,6 +23,7 @@ src_compile() {
 }
 
 src_install() {
+    default
     dobin "${PN}"
-    dodoc README.md
+    doman "man/man1/${PN}.1"
 }
